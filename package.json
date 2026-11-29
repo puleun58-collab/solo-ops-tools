@@ -1,0 +1,11 @@
+{
+  "name": "solo-ops-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SoloOps Calculators — three free English calculators for solo creators and freelancers (Gumroad profit, freelance rate, AI ROI).",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "license": "MIT"
+}

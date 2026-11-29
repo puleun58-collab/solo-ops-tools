@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoloOps Calculators — free Gumroad profit, freelance rate &amp; AI ROI tools</title>
+<meta name="description" content="Three free calculators for solo creators and freelancers: what a Gumroad sale really pays you, the hourly rate your income goal needs, and whether your AI tools pay for themselves. No signup — every number stays in your browser.">
+<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloOps Calculators">
+<meta property="og:title" content="SoloOps Calculators — free tools for solo operators">
+<meta property="og:description" content="Gumroad profit, freelance hourly rate and AI ROI in three free calculators. No signup, nothing leaves your browser.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SoloOps Calculators — free tools for solo operators">
+<meta name="twitter:description" content="What a Gumroad sale really pays, the rate your income goal needs, and whether AI pays for itself.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234053e8'/%3E%3Ctext x='32' y='45' font-size='36' font-family='-apple-system,Segoe UI,sans-serif' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SoloOps Calculators",
+  "url": "https://puleun58-collab.github.io/solo-ops-tools/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Free calculators for solo creators and freelancers: Gumroad product profit, freelance hourly rate and project quote, and AI cost versus time saved.",
+  "featureList": [
+    "Gumroad profit and pricing calculator",
+    "Freelance hourly rate and project quote calculator",
+    "AI API cost and workflow ROI estimator"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calculators">Skip to the calculators</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span class="brand-name">SoloOps <span class="brand-dim">Calculators</span></span>
+    </a>
+    <nav class="head-nav" aria-label="Free and paid templates">
+      <a class="nav-link" href="https://puleun.gumroad.com/l/office-ai-prompts-starter" target="_blank" rel="noopener">Free kit</a>
+      <a class="nav-link nav-link-strong" href="https://puleun.gumroad.com" target="_blank" rel="noopener">Templates&nbsp;↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="pill"><span class="dot" aria-hidden="true"></span> Free · No signup · Runs in your browser</p>
+    <h1>Free calculators for<br class="br-wide"> <span class="hl">solo operators</span></h1>
+    <p class="lede">Price a digital product, set a freelance rate you can actually live on, and check whether your AI stack pays for itself. Nothing is uploaded, stored or emailed — the numbers stay on this device.</p>
+    <ul class="trust">
+      <li>3 tools, no paywall</li>
+      <li>Mobile friendly</li>
+      <li>No tracking</li>
+    </ul>
+  </section>
+
+  <section class="wrap calculators" id="calculators">
+    <div class="tabs" role="tablist" aria-label="Choose a calculator">
+      <button class="tab is-active" role="tab" id="tab-product" aria-controls="panel-product" aria-selected="true" data-panel="product">
+        <span class="tab-num">1</span>
+        <span class="tab-text">Product profit</span>
+      </button>
+      <button class="tab" role="tab" id="tab-rate" aria-controls="panel-rate" aria-selected="false" tabindex="-1" data-panel="rate">
+        <span class="tab-num">2</span>
+        <span class="tab-text">Freelance rate</span>
+      </button>
+      <button class="tab" role="tab" id="tab-ai" aria-controls="panel-ai" aria-selected="false" tabindex="-1" data-panel="ai">
+        <span class="tab-num">3</span>
+        <span class="tab-text">AI ROI</span>
+      </button>
+    </div>
+
+    <!-- 1 ── Product profit -->
+    <section class="panel is-active" id="panel-product" role="tabpanel" aria-labelledby="tab-product" tabindex="0">
+      <div class="grid">
+        <form class="card form" id="form-product" autocomplete="off" novalidate>
+          <div class="card-head">
+            <h2>Digital product profit &amp; pricing</h2>
+            <p>What one sale really pays you, and how many you need to hit a monthly goal.</p>
+          </div>
+
+          <div class="fields">
+            <label class="field">
+              <span class="label">Product price</span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="p-price" name="price" type="number" inputmode="decimal" min="0" step="1" value="29">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Sales per month</span>
+              <span class="input-wrap">
+                <input id="p-units" name="units" type="number" inputmode="numeric" min="0" step="1" value="20">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Monthly profit goal</span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="p-goal" name="goal" type="number" inputmode="decimal" min="0" step="50" value="1000">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Affiliate / extra cost <span class="hint">% of price</span></span>
+              <span class="input-wrap">
+                <input id="p-extra" name="extra" type="number" inputmode="decimal" min="0" max="100" step="1" value="0">
+                <span class="affix affix-end">%</span>
+              </span>
+            </label>
+          </div>
+
+          <details class="adv">
+            <summary>Fee assumptions</summary>
+            <p class="adv-note">Gumroad takes <strong>10% + $0.50</strong> on sales through your own link, plus card processing of <strong>2.9% + $0.30</strong>. Discover sales are a flat <strong>30%</strong> with processing included. Above $20,000 of direct sales in one month the cut drops to 5% + $0.50 — edit anything below if your rates differ.</p>
+            <div class="fields fields-compact">
+              <label class="field">
+                <span class="label">Gumroad cut</span>
+                <span class="input-wrap"><input id="p-fee-platform" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="10"><span class="affix affix-end">%</span></span>
+              </label>
+              <label class="field">
+                <span class="label">Fixed fee</span>
+                <span class="input-wrap"><span class="affix">$</span><input id="p-fee-fixed" type="number" inputmode="decimal" min="0" step="0.05" value="0.50"></span>
+              </label>
+              <label class="field">
+                <span class="label">Card processing</span>
+                <span class="input-wrap"><input id="p-fee-proc" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="2.9"><span class="affix affix-end">%</span></span>
+              </label>
+              <label class="field">
+                <span class="label">Card fixed</span>
+                <span class="input-wrap"><span class="affix">$</span><input id="p-fee-procfix" type="number" inputmode="decimal" min="0" step="0.05" value="0.30"></span>
+              </label>
+              <label class="field">
+                <span class="label">Discover fee</span>
+                <span class="input-wrap"><input id="p-fee-discover" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="30"><span class="affix affix-end">%</span></span>
+              </label>
+            </div>
+          </details>
+
+          <div class="form-foot">
+            <button type="button" class="btn btn-ghost btn-small" data-reset="product">Reset</button>
+          </div>
+        </form>
+
+        <div class="card results">
+          <div class="results-head">
+            <h2>Your numbers</h2>
+            <button type="button" class="copy" data-copy="product">Copy</button>
+          </div>
+          <div class="results-body" id="out-product" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 ── Freelance rate -->
+    <section class="panel" id="panel-rate" role="tabpanel" aria-labelledby="tab-rate" tabindex="0" hidden>
+      <div class="grid">
+        <form class="card form" id="form-rate" autocomplete="off" novalidate>
+          <div class="card-head">
+            <h2>Freelance hourly rate &amp; quote</h2>
+            <p>Start from the income you want to keep, not from what a client will pay.</p>
+          </div>
+
+          <div class="seg" role="group" aria-labelledby="rate-period-label">
+            <p class="label" id="rate-period-label">Income goal is</p>
+            <label><input type="radio" name="r-period" value="year" checked><span>Per year</span></label>
+            <label><input type="radio" name="r-period" value="month"><span>Per month</span></label>
+          </div>
+
+          <div class="fields">
+            <label class="field">
+              <span class="label">Income goal <span class="hint">take-home</span></span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="r-goal" name="goal" type="number" inputmode="decimal" min="0" step="1000" value="60000">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Weeks worked / year</span>
+              <span class="input-wrap">
+                <input id="r-weeks" name="weeks" type="number" inputmode="numeric" min="1" max="52" step="1" value="48">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Hours available / week</span>
+              <span class="input-wrap">
+                <input id="r-hours" name="hours" type="number" inputmode="decimal" min="1" max="168" step="1" value="30">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Non-billable time <span class="hint">sales, admin</span></span>
+              <span class="input-wrap">
+                <input id="r-nonbill" name="nonbill" type="number" inputmode="decimal" min="0" max="95" step="1" value="30">
+                <span class="affix affix-end">%</span>
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Tax &amp; overhead buffer</span>
+              <span class="input-wrap">
+                <input id="r-buffer" name="buffer" type="number" inputmode="decimal" min="0" max="95" step="1" value="30">
+                <span class="affix affix-end">%</span>
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Project size</span>
+              <span class="input-wrap">
+                <input id="r-projhours" name="projhours" type="number" inputmode="decimal" min="0" step="1" value="20">
+                <span class="affix affix-end">hours</span>
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Quote risk buffer</span>
+              <span class="input-wrap">
+                <input id="r-margin" name="margin" type="number" inputmode="decimal" min="0" max="200" step="1" value="15">
+                <span class="affix affix-end">%</span>
+              </span>
+            </label>
+          </div>
+
+          <details class="adv">
+            <summary>How this works</summary>
+            <p class="adv-note">Hourly rate = (income goal ÷ (1 − tax &amp; overhead buffer)) ÷ billable hours per year. Billable hours = hours available per week × (1 − non-billable share) × weeks worked. The buffer covers tax, software, insurance and unpaid time off, so the rate holds up when a client asks for a discount.</p>
+          </details>
+
+          <div class="form-foot">
+            <button type="button" class="btn btn-ghost btn-small" data-reset="rate">Reset</button>
+          </div>
+        </form>
+
+        <div class="card results">
+          <div class="results-head">
+            <h2>Your numbers</h2>
+            <button type="button" class="copy" data-copy="rate">Copy</button>
+          </div>
+          <div class="results-body" id="out-rate" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 ── AI ROI -->
+    <section class="panel" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai" tabindex="0" hidden>
+      <div class="grid">
+        <form class="card form" id="form-ai" autocomplete="off" novalidate>
+          <div class="card-head">
+            <h2>AI API cost &amp; workflow ROI</h2>
+            <p>What the AI costs per job, and what the hours it gives back are worth.</p>
+          </div>
+
+          <div class="seg" role="group" aria-labelledby="ai-mode-label">
+            <p class="label" id="ai-mode-label">Price the AI by</p>
+            <label><input type="radio" name="a-mode" value="tokens" checked><span>Tokens</span></label>
+            <label><input type="radio" name="a-mode" value="call"><span>Per call</span></label>
+          </div>
+
+          <div class="fields">
+            <label class="field">
+              <span class="label">Jobs per month</span>
+              <span class="input-wrap">
+                <input id="a-tasks" name="tasks" type="number" inputmode="numeric" min="0" step="10" value="200">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Minutes saved / job</span>
+              <span class="input-wrap">
+                <input id="a-minutes" name="minutes" type="number" inputmode="decimal" min="0" step="1" value="10">
+                <span class="affix affix-end">min</span>
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Your hourly rate</span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="a-rate" name="rate" type="number" inputmode="decimal" min="0" step="5" value="60">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Monthly subscriptions</span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="a-sub" name="sub" type="number" inputmode="decimal" min="0" step="1" value="20">
+              </span>
+            </label>
+          </div>
+
+          <div class="fields" data-mode="tokens">
+            <label class="field">
+              <span class="label">Input tokens / job</span>
+              <span class="input-wrap">
+                <input id="a-in" name="intokens" type="number" inputmode="numeric" min="0" step="100" value="1200">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Output tokens / job</span>
+              <span class="input-wrap">
+                <input id="a-out" name="outtokens" type="number" inputmode="numeric" min="0" step="100" value="500">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Input price <span class="hint">per 1M tokens</span></span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="a-inprice" name="inprice" type="number" inputmode="decimal" min="0" step="0.1" value="3">
+              </span>
+            </label>
+            <label class="field">
+              <span class="label">Output price <span class="hint">per 1M tokens</span></span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="a-outprice" name="outprice" type="number" inputmode="decimal" min="0" step="0.1" value="15">
+              </span>
+            </label>
+          </div>
+
+          <div class="fields" data-mode="call" hidden>
+            <label class="field">
+              <span class="label">Cost per AI call</span>
+              <span class="input-wrap"><span class="affix">$</span>
+                <input id="a-callprice" name="callprice" type="number" inputmode="decimal" min="0" step="0.01" value="0.05">
+              </span>
+            </label>
+          </div>
+
+          <details class="adv">
+            <summary>How this works</summary>
+            <p class="adv-note">Cost per job = (input tokens × input price + output tokens × output price) ÷ 1,000,000, or the flat price per call. Monthly AI cost = jobs × cost per job + subscriptions. Hours saved = jobs × minutes saved ÷ 60. ROI = value of the hours saved ÷ monthly AI cost. Model prices change often — check your provider's current per-million-token price.</p>
+          </details>
+
+          <div class="form-foot">
+            <button type="button" class="btn btn-ghost btn-small" data-reset="ai">Reset</button>
+          </div>
+        </form>
+
+        <div class="card results">
+          <div class="results-head">
+            <h2>Your numbers</h2>
+            <button type="button" class="copy" data-copy="ai">Copy</button>
+          </div>
+          <div class="results-body" id="out-ai" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <section class="wrap cta" id="store">
+    <div class="cta-copy">
+      <p class="cta-eyebrow">Free &amp; paid templates</p>
+      <h2>Want the systems instead of the math?</h2>
+      <p>Notion workspaces, finance sheets, outreach sequences and automation blueprints for people who run their own shop. Two of the 13 kits are free.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="https://puleun.gumroad.com" target="_blank" rel="noopener">Browse the templates</a>
+      <a class="btn btn-ghost" href="https://puleun.gumroad.com/l/office-ai-prompts-starter" target="_blank" rel="noopener">Start with the free kit</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <p class="disclaimer">Estimates are for planning purposes only; actual platform fees and taxes vary by region.</p>
+    <p class="foot-meta">SoloOps Calculators · Independent tool, not affiliated with Gumroad, Stripe or any AI provider · Every calculation runs in your browser and nothing is stored or sent. <a href="https://puleun.gumroad.com" target="_blank" rel="noopener">Templates ↗</a></p>
+  </div>
+</footer>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
