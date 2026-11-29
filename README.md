@@ -21,6 +21,7 @@ index.html            the whole page (three tabs)
 assets/style.css      mobile-first stylesheet, light and dark
 assets/calc.js        pure calculation functions (exported, testable)
 assets/app.js         form wiring and result rendering
+assets/og.png         1200×630 social preview card (made by make_og.py)
 tests/calc.test.mjs   unit tests for every formula
 tests/smoke.test.mjs  jsdom tests that run the real page
 ```
